@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StockPay</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+}
+
+header {
+    background: #1e272e;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background: #2f3640;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    flex: 1;
+    min-width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin: 0;
+    color: #555;
+}
+
+.card p {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.stock-table {
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #1e272e;
+    color: white;
+}
+
+.positive {
+    color: green;
+}
+
+.negative {
+    color: red;
+}
+
+form {
+    margin-top: 20px;
+}
+
+input, select, button {
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    background: #0984e3;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+footer {
+    margin-top: 40px;
+    text-align: center;
+    padding: 10px;
+    background: #1e272e;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>StockPay</h1>
+    <p>Invest. Track. Grow.</p>
+</header>
+
+<nav>
+    <a href="#">Dashboard</a>
+    <a href="#">Stocks</a>
+    <a href="#">Payments</a>
+    <a href="#">Login</a>
+</nav>
+
+<div class="container">
+
+    <div class="cards">
+        <div class="card">
+            <h3>Total Balance</h3>
+            <p>₱50,000</p>
+        </div>
+        <div class="card">
+            <h3>Investments</h3>
+            <p>₱35,000</p>
+        </div>
+        <div class="card">
+            <h3>Profit/Loss</h3>
+            <p class="positive">+₱5,200</p>
+        </div>
+    </div>
+
+    <div class="stock-table">
+        <h2>Stock Market</h2>
+
+        <table>
+            <tr>
+                <th>Company</th>
+                <th>Symbol</th>
+                <th>Price</th>
+                <th>Change</th>
+            </tr>
+            <tr>
+                <td>Apple</td>
+                <td>AAPL</td>
+                <td>$180</td>
+                <td class="positive">+1.5%</td>
+            </tr>
+            <tr>
+                <td>Google</td>
+                <td>GOOGL</td>
+                <td>$2800</td>
+                <td class="negative">-0.8%</td>
+            </tr>
+            <tr>
+                <td>Tesla</td>
+                <td>TSLA</td>
+                <td>$750</td>
+                <td class="positive">+2.3%</td>
+            </tr>
+        </table>
+
+        <h3>Buy / Sell Stock</h3>
+        <form>
+            <input type="text" placeholder="Stock Symbol (e.g. AAPL)" required>
+            <select>
+                <option>Buy</option>
+                <option>Sell</option>
+            </select>
+            <input type="number" placeholder="Amount" required>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 StockPay</p>
+</footer>
+
+</body>
+</html>
